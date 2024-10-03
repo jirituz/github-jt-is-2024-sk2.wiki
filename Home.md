@@ -24,3 +24,4 @@ Welcome to the github-jt-si-2024-sk2 wiki!
 ### Zrušení identifikace (pro všechny repossition v počítači) 
 - `git config --global --unset user.name` 
 - `git config --global --unset user.email`
+
