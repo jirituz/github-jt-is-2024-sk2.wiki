@@ -25,3 +25,7 @@ Welcome to the github-jt-si-2024-sk2 wiki!
 - `git config --global --unset user.name` 
 - `git config --global --unset user.email`
 
+### ověření napojení na REPO
+
+- ověření vzdáleného repozitáře (origin): `git remote -v`
+- simulace push: `git push --dry-run`
